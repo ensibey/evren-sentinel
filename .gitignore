@@ -1,0 +1,43 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Databases & local state
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+
+# Large datasets & archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.pt
+*.onnx
+*.tflite
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
