@@ -51,10 +51,11 @@ EVREN (`evren.ssyz.org.tr`) üzerindeki **72× NVIDIA H200** kümesinde bizzat e
 
 | Model | Mimari | Görev | mAP@50 | mAP@50-95 | Precision | Recall | F1 | Süre | Maliyet |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`pcb-yolo26s-v1`** | YOLO26 Small | PCB Hata (6 Sınıf) | **%94,5** | %48,1 | **%96,1** | **%89,6** | **%92,7** | 5 dk | 0,9 CR |
+| **`pcb-rtdetr-l-v1`** | RT-DETR Large | PCB Hata (6 Sınıf) | **%95,4** | %48,1 | **%96,9** | **%93,1** | **%94,9** | 18 dk | 3,2 CR |
+| **`pcb-yolo26s-v1`** | YOLO26 Small | PCB Hata (6 Sınıf) | %94,5 | %48,1 | %96,1 | %89,6 | %92,7 | 5 dk | 0,9 CR |
 | **`hardhat-yolo26n-v1`** | YOLO26 Nano | İSG Baret (1.974 Görsel) | **%92,8** | **%54,0** | %90,6 | %86,6 | %88,5 | 8 dk | 1,4 CR |
 | **`pcb-yolo11n-baseline`** | YOLO11 Nano | PCB Hata (6 Sınıf) | %89,4 | %45,1 | %91,9 | %83,6 | %87,6 | 4 dk | 0,8 CR |
-| **`pcb-rtdetr-l-v1`** | RT-DETR Large | PCB Hata (6 Sınıf) | *Kuyrukta* | — | — | — | — | ~72 ep | ~0,42 CR |
+| **`yangin-duman-yolo26n-v1`** | YOLO26 Nano | Yangın & Duman (2.000 TR) | *Eğitiliyor* | — | — | — | — | 100 ep | ~0,27 CR |
 
 ### EVREN Veri Setleri
 - [Endüstriyel PCB Devre Kartı Hata Tespiti (6 Sınıf)](https://evren.ssyz.org.tr/datasets/ubcff5773d933/endustriyel-pcb-devre-karti-hata-tespiti-6-sinif) — 693 görsel, 2.953 etiket (MIT)

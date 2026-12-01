@@ -95,10 +95,11 @@ Real models trained on **EVREN (`evren.ssyz.org.tr`)** 72× NVIDIA H200 cluster 
 
 | Model | Architecture | Mission | mAP@50 | mAP@50-95 | Precision | Recall | F1 | Duration | Cost |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`pcb-yolo26s-v1`** | YOLO26 Small | PCB Defect (6 classes) | **94.5%** | 48.1% | **96.1%** | **89.6%** | **92.7%** | 5 min | 0.9 CR |
+| **`pcb-rtdetr-l-v1`** | RT-DETR Large | PCB Defect (6 classes) | **95.4%** | 48.1% | **96.9%** | **93.1%** | **94.9%** | 18 min | 3.2 CR |
+| **`pcb-yolo26s-v1`** | YOLO26 Small | PCB Defect (6 classes) | 94.5% | 48.1% | 96.1% | 89.6% | 92.7% | 5 min | 0.9 CR |
 | **`hardhat-yolo26n-v1`** | YOLO26 Nano | PPE Hard-Hat (1,974 imgs) | **92.8%** | **54.0%** | 90.6% | 86.6% | 88.5% | 8 min | 1.4 CR |
 | **`pcb-yolo11n-baseline`** | YOLO11 Nano | PCB Defect (6 classes) | 89.4% | 45.1% | 91.9% | 83.6% | 87.6% | 4 min | 0.8 CR |
-| **`pcb-rtdetr-l-v1`** | RT-DETR Large | PCB Defect (6 classes) | *Queued* | — | — | — | — | ~72 ep | ~0.42 CR |
+| **`yangin-duman-yolo26n-v1`** | YOLO26 Nano | Fire & Smoke (2,000 TR imgs) | *Training* | — | — | — | — | 100 ep | ~0.27 CR |
 
 ### Published EVREN Datasets
 - [Endüstriyel PCB Devre Kartı Hata Tespiti (6 Sınıf)](https://evren.ssyz.org.tr/datasets/ubcff5773d933/endustriyel-pcb-devre-karti-hata-tespiti-6-sinif) — 693 images, 2,953 boxes (MIT)
